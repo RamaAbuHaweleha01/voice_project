@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# Audio samples (اختياري: إذا كبيرة جدًا)
+*.mp3
+*.wav
+*.flac
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Sphinx build
+docs/_build/
+
